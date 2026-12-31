@@ -1,95 +1,93 @@
-<h1 align="center">Hola!!! soy Matt Gomez <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">¡Hola! Soy Matt Gomez <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="Saludo"></h1>
 
 <h3 align="center">✨ Desarrollador amateur • Curioso • Creativo • Siempre aprendiendo ✨</h3>
 
-<br>
-
-<h2>😄 Sobre mí</h2>
-
-<p align="justify">
-Soy Matt Gomez, un desarrollador amateur que disfruta aprender y descubrir cosas nuevas. Todo lo que sé lo he aprendido por curiosidad, práctica y muchas ganas de crecer. Me encanta meterme en problemas técnicos solo para ver cómo se resuelven.
-</p>
-
-<p align="justify">
-Me gusta codificar, diseñar, innovar y experimentar. Soy entusiasta, sociable y siempre estoy buscando un reto nuevo que me haga decir: “¿y si intento esto?”. Disfruto conocer gente, intercambiar ideas y compartir lo que voy aprendiendo.
-</p>
-
-<p align="justify">
-No busco ser perfecto; busco mejorar. Me gusta construir cosas reales, equivocarme, arreglarlas y seguir avanzando. Mi meta es aprender haciendo y crear cosas que me emocionen.
-</p>
-
-<br>
-
-<h2>🛠️ Habilidades</h2>
-
-### 👉 Lenguajes de Programación
-<a href="#"><img alt="C++" src="https://img.shields.io/badge/-C++-333333?style=flat&logo=C%2B%2B&logoColor=00599C"></a>
-&nbsp;<a href="#"><img alt="Java" src="https://img.shields.io/badge/-Java-333333?style=flat&logo=Java&logoColor=007396"></a>
-&nbsp;<a href="#"><img alt="PHP" src="https://img.shields.io/badge/-PHP-333333?style=flat&logo=php"></a>
-&nbsp;<a href="#"><img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white"></a>
-&nbsp;<a href="#"><img alt="HTML5" src="https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5"></a>
-&nbsp;<a href="#"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github"></a>
-&nbsp;<a href="#"><img alt="Unity" src="https://img.shields.io/badge/-Unity-333333?style=flat&logo=unity"></a>
-
-### 👉 Databases & Cloud Hosting
-<a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-%2300f.svg?style=flat&llogo=mysql&logoColor=white"></a>
-&nbsp;<a href="#"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?style=flat&llogo=github&logoColor=white"></a>
-
-### 👉 Diseño Gráfico
-<a href="#"><img alt="Adobe Illustrator" src="https://img.shields.io/badge/Adobe%20Illustrator-%23FF9A00.svg?style=flat&logo=adobeillustrator&logoColor=white"/></a>
-&nbsp;<a href="#"><img alt="Adobe Indesign" src="https://img.shields.io/badge/Adobe%20Indesign-%e749a0.svg?style=flat&logo=adobeindesign&logoColor=white"/></a>
-&nbsp;<a href="#"><img alt="Adobe Premiere Pro" src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-%2300f.svg?style=flat&logo=adobepremierepro&logoColor=white"/></a>
-
-### 👉 Sistemas operativos
-<a href="#"><img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=Windows&logoColor=white"></a>
-&nbsp;<a href="#"><img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=Ubuntu&logoColor=white"></a>
-&nbsp;<a href="#"><img alt="Android" src="https://img.shields.io/badge/-Android-333333?style=flat&logo=android"></a>
-
-<br>
-
-<h2>🌟 OTX Server 2 — Mi proyecto y su ideal</h2>
-
-<p align="justify">
-OTX Server 2 es mi proyecto favorito y el lugar donde más he aprendido. Aquí descubrí cómo funciona un servidor por dentro, cómo se organiza un proyecto grande y cómo se construye algo que realmente corre y responde. Es mi espacio de práctica: pruebo, rompo, arreglo, mejoro y vuelvo a intentar. Cada cambio es una pequeña victoria y una nueva lección.
+<p align="center">
+  Me gusta aprender haciendo, compartir lo que descubro y convertir las ideas en proyectos reales.
 </p>
 
 <p align="center">
-<a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img alt="OTX Server" src="https://raw.githubusercontent.com/mattyx14/otxserver/main/cmake/otxserver.ico" width="120"></a>
+  <a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img src="https://img.shields.io/badge/Proyecto%20destacado-OTX%20Server%202-7C3AED?style=for-the-badge" alt="Conoce OTX Server 2"></a>
+  <a href="https://github.com/mattyx14"><img src="https://img.shields.io/github/followers/mattyx14?style=for-the-badge&logo=github&label=Seguidores" alt="Seguidores en GitHub"></a>
 </p>
 
-<p align="justify">
-El ideal detrás de OTX Server es muy sencillo: <strong>aprender, mejorar y compartir</strong>. No busca ser el servidor más avanzado del mundo; busca ser un lugar donde cualquiera pueda entender cómo funciona un servidor y cómo se puede mejorar poco a poco, sin complicarse la vida.
+---
+
+## 😄 Sobre mí
+
+Soy Matt, un desarrollador amateur al que le encanta aprender y descubrir cosas nuevas. Lo que sé lo he aprendido con curiosidad, práctica y muchas ganas de crecer. Me gusta meterme en problemas técnicos para ver cómo se resuelven y preguntarme: **¿y si intento esto?**
+
+Disfruto programar, diseñar, experimentar y conocer personas con quienes compartir ideas. No busco ser perfecto; busco mejorar: construir, equivocarme, arreglarlo y seguir avanzando. 🚀
+
+## 🌟 OTX Server 2 — Mi proyecto destacado
+
+<p align="center">
+  <a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img src="./OTX2_LOGO.png" alt="Logo de OTX Server 2" width="200"></a>
 </p>
 
-<ul align="justify">
-<li>Aprender sin presión</li>
-<li>Mejorar paso a paso</li>
-<li>Código fácil de explorar</li>
-<li>Un proyecto que crece contigo</li>
-<li>Un espacio para practicar y divertirse</li>
-</ul>
+**OTX Server 2** es el proyecto donde más he aprendido y una parte importante de mi camino como desarrollador. Es un servidor Open Tibia para **Tibia 8.60**, en el que he trabajado para modernizar su base sin perder la esencia de OTX 2.
 
-<p align="justify">
-Para mí, OTX Server es más que un servidor: es el proyecto que me ha ayudado a crecer como desarrollador amateur. Es mi forma de demostrar que con paciencia, curiosidad y ganas, cualquiera puede crear algo que funcione y que inspire a seguir aprendiendo.
+Aquí he aprendido cómo funciona un servidor por dentro y cómo mantener un proyecto que sigue creciendo: pruebo, rompo, arreglo, mejoro y vuelvo a intentar. Cada cambio es una pequeña victoria y una nueva lección.
+
+### 🚀 ¿Qué encontrarás en OTX 2?
+
+- 🖥️ Una interfaz de administración para Windows, con opción de consola y controles de Login Server.
+- 🌍 Configuración de mundos y herramientas para administrar el servidor y su contenido.
+- ⚙️ Sistemas y configuraciones para items, outfits, NPC y Cast.
+- 🗄️ Persistencia con MySQL/MariaDB y documentación para compilar y comenzar.
+
+El ideal sigue siendo el mismo: **aprender, mejorar y compartir**. Quiero que sea un espacio para explorar, experimentar y disfrutar el proceso de crear algo propio.
+
+<p align="center">
+  <a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img src="https://img.shields.io/badge/Explorar-OTX%20Server%202-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explorar OTX Server 2"></a>
+  <a href="https://github.com/mattyx14/otxserver/blob/otxserv2/docs/README.md"><img src="https://img.shields.io/badge/Leer-documentación-2563EB?style=for-the-badge" alt="Leer la documentación de OTX Server 2"></a>
 </p>
 
-<br>
+## 🛠️ Habilidades y herramientas
+
+### 👉 Lenguajes y desarrollo
+
+![C++](https://img.shields.io/badge/C%2B%2B-333333?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Java](https://img.shields.io/badge/Java-333333?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-333333?style=flat-square&logo=php&logoColor=777BB4)
+![HTML5](https://img.shields.io/badge/HTML5-333333?style=flat-square&logo=html5&logoColor=E34F26)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078D7?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-333333?style=flat-square&logo=unity&logoColor=white)
+
+### 👉 Bases de datos y hosting
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-327FC7?style=flat-square&logo=github&logoColor=white)
+
+### 👉 Diseño gráfico
+
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
+![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-E749A0?style=flat-square&logo=adobeindesign&logoColor=white)
+![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-5252CC?style=flat-square&logo=adobepremierepro&logoColor=white)
+
+### 👉 Sistemas operativos
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Android](https://img.shields.io/badge/Android-333333?style=flat-square&logo=android&logoColor=3DDC84)
+
+---
 
 <h2 align="center">📬 Mis redes sociales</h2>
 
-<p align="center">¡Conéctate conmigo! Me encanta hablar de ideas, proyectos y tecnología.</p></p>
-
-<p align="center"><a href="mailto:marranas6@gmail.com"><img src="https://img.icons8.com/bubbles/50/gmail.png" alt="Gmail"/></a>
-&nbsp;<a href="https://github.com/mattyx14"><img src="https://img.icons8.com/bubbles/50/github.png" alt="GitHub"/></a>
-&nbsp;<a href="https://www.instagram.com/sintillogonzalez"><img src="https://img.icons8.com/bubbles/50/instagram.png" alt="Instagram"/></a>
-&nbsp;<a href="https://wa.me/523211052483"><img src="https://img.icons8.com/bubbles/50/whatsapp.png" alt="WhatsApp"/></a>
-</p>
-
-<br>
-
-<h3 align="center">🔥 Stats</h3>
+<p align="center">¡Conéctate conmigo! Me encanta hablar de ideas, proyectos y tecnología.</p>
 
 <p align="center">
-<img src="https://img.shields.io/github/followers/mattyx14">
-<img src="https://img.shields.io/github/forks/mattyx14/otxserver">
+  <a href="mailto:marranas6@gmail.com"><img src="https://img.icons8.com/bubbles/50/gmail.png" alt="Gmail"></a>
+  <a href="https://github.com/mattyx14"><img src="https://img.icons8.com/bubbles/50/github.png" alt="GitHub"></a>
+  <a href="https://www.instagram.com/sintillogonzalez"><img src="https://img.icons8.com/bubbles/50/instagram.png" alt="Instagram"></a>
+  <a href="https://wa.me/523211052483"><img src="https://img.icons8.com/bubbles/50/whatsapp.png" alt="WhatsApp"></a>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/mattyx14?style=flat-square&label=Seguidores" alt="Seguidores en GitHub">
+  <img src="https://img.shields.io/github/forks/mattyx14/otxserver?style=flat-square&label=Forks%20de%20OTX" alt="Forks de OTX Server">
+</p>
+
+<p align="center"><em>Aprender, crear y compartir. ✨</em></p>
