@@ -31,6 +31,8 @@ Disfruto programar, diseñar, experimentar y conocer personas con quienes compar
 
 OTX 2 es un programa de servidor Open Tibia: permite a quienes disfrutan crear sus propios mundos preparar y administrar una experiencia de juego compatible con clientes de **Tibia 8.60**. No es el juego ni el cliente oficial; es una base para construir, personalizar y compartir un servidor propio.
 
+El nombre **OTX** refleja la idea del proyecto: **OT** significa *OpenTibia* y **X** representa cualquier versión, con la visión de admitir varios protocolos compartiendo el mismo código y los mismos datos. La versión actual se centra en **8.60**, pero planeo recuperar el soporte para protocolos anteriores y posteriores.
+
 ### 🚀 ¿Qué puedes hacer con OTX 2?
 
 - 🌍 Crear y administrar un mundo donde otras personas puedan conectarse y jugar.
