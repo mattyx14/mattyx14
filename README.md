@@ -41,6 +41,7 @@ El ideal sigue siendo el mismo: **aprender, mejorar y compartir**. Quiero que se
 <p align="center">
   <a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img src="https://img.shields.io/badge/Explorar-OTX%20Server%202-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explorar OTX Server 2"></a>
   <a href="https://github.com/mattyx14/otxserver/blob/otxserv2/docs/README.md"><img src="https://img.shields.io/badge/Leer-documentación-2563EB?style=for-the-badge" alt="Leer la documentación de OTX Server 2"></a>
+  <a href="https://www.paypal.com/donate/?hosted_button_id=NYNGELYL6LLU6"><img src="https://img.shields.io/badge/Apoyar%20OTX%202-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white" alt="Apoyar OTX Server 2 con una donación por PayPal"></a>
 </p>
 
 ## 🛠️ Habilidades y herramientas
