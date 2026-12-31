@@ -2,6 +2,8 @@
 
 <h3 align="center">✨ Desarrollador amateur • Curioso • Creativo • Siempre aprendiendo ✨</h3>
 
+<p align="center">💼 Asesor de Servicios Financieros en BanCoppel</p>
+
 <p align="center">
   Me gusta aprender haciendo, compartir lo que descubro y convertir las ideas en proyectos reales.
 </p>
