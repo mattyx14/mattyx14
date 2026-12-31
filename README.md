@@ -22,21 +22,21 @@ Disfruto programar, diseñar, experimentar y conocer personas con quienes compar
 ## 🌟 OTX Server 2 — Mi proyecto destacado
 
 <p align="center">
-  <a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img src="./OTX2_LOGO.png" alt="Logo de OTX Server 2" width="200"></a>
+	<img src="./OTX2_LOGO.png" alt="Logo de OTX Server 2" width="200">
 </p>
 
-**OTX Server 2** es el proyecto donde más he aprendido y una parte importante de mi camino como desarrollador. Es un servidor Open Tibia para **Tibia 8.60**, en el que he trabajado para modernizar su base sin perder la esencia de la base original de Tibia.
+**OTX Server 2** es el proyecto donde más he aprendido y una parte importante de mi camino como desarrollador. Nació de mi gusto por **Tibia**, un juego de rol multijugador en línea ambientado en un mundo de fantasía, donde puedes explorar, luchar contra criaturas y vivir aventuras con otras personas.
 
-Aquí he aprendido cómo funciona un servidor por dentro y cómo mantener un proyecto que sigue creciendo: pruebo, rompo, arreglo, mejoro y vuelvo a intentar. Cada cambio es una pequeña victoria y una nueva lección.
+OTX 2 es un programa de servidor Open Tibia: permite a quienes disfrutan crear sus propios mundos preparar y administrar una experiencia de juego compatible con clientes de **Tibia 8.60**. No es el juego ni el cliente oficial; es una base para construir, personalizar y compartir un servidor propio.
 
-### 🚀 ¿Qué encontrarás en OTX 2?
+### 🚀 ¿Qué puedes hacer con OTX 2?
 
-- 🖥️ Una interfaz de administración para Windows, con opción de consola y controles de Login Server.
-- 🌍 Configuración de mundos y herramientas para administrar el servidor y su contenido.
-- ⚙️ Sistemas y configuraciones para items, outfits, NPC y Cast.
-- 🗄️ Persistencia con MySQL/MariaDB y documentación para compilar y comenzar.
+- 🌍 Crear y administrar un mundo donde otras personas puedan conectarse y jugar.
+- 🐉 Personalizar criaturas, objetos, personajes y otros elementos de la aventura.
+- 🖥️ Administrar el servidor desde una interfaz en Windows o mediante la consola.
+- 📚 Aprender a prepararlo y configurarlo con las guías del proyecto.
 
-El ideal sigue siendo el mismo: **aprender, mejorar y compartir**. Quiero que sea un espacio para explorar, experimentar y disfrutar el proceso de crear algo propio.
+He trabajado para modernizar su base sin perder la esencia de Tibia que inspiró el proyecto. Aquí pruebo, rompo, arreglo, mejoro y vuelvo a intentar. El ideal sigue siendo el mismo: **aprender, mejorar y compartir** mientras disfrutamos creando algo propio.
 
 <p align="center">
   <a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img src="https://img.shields.io/badge/Explorar-OTX%20Server%202-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explorar OTX Server 2"></a>
@@ -80,11 +80,15 @@ El ideal sigue siendo el mismo: **aprender, mejorar y compartir**. Quiero que se
 <p align="center">¡Conéctate conmigo! Me encanta hablar de ideas, proyectos y tecnología.</p>
 
 <p align="center">
-  <a href="mailto:marranas6@gmail.com"><img src="https://img.icons8.com/bubbles/50/gmail.png" alt="Gmail"></a>
+	<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=marranas6%40gmail.com"><img src="https://img.icons8.com/bubbles/50/gmail.png" alt="Escríbeme por Gmail"></a>
   <a href="https://github.com/mattyx14"><img src="https://img.icons8.com/bubbles/50/github.png" alt="GitHub"></a>
   <a href="https://www.instagram.com/sintillogonzalez"><img src="https://img.icons8.com/bubbles/50/instagram.png" alt="Instagram"></a>
   <a href="https://wa.me/523211052483"><img src="https://img.icons8.com/bubbles/50/whatsapp.png" alt="WhatsApp"></a>
 </p>
+
+<p align="center">Correo: <a href="mailto:marranas6@gmail.com">marranas6@gmail.com</a></p>
+
+<p align="center"><sub>Para abrir un enlace sin salir del perfil, usa Ctrl + clic (o Cmd + clic en Mac).</sub></p>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/mattyx14?style=flat-square&label=Seguidores" alt="Seguidores en GitHub">
