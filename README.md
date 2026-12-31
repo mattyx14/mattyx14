@@ -48,23 +48,36 @@ He trabajado para modernizar su base sin perder la esencia de Tibia que inspiró
 
 ### 👉 Lenguajes y desarrollo
 
-`C++` · `Java` · `PHP` · `HTML5`
+![C++](https://img.shields.io/badge/C%2B%2B-333333?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Java](https://img.shields.io/badge/Java-333333?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-333333?style=flat-square&logo=php&logoColor=777BB4)
+![HTML5](https://img.shields.io/badge/HTML5-333333?style=flat-square&logo=html5&logoColor=E34F26)
 
 ### 👉 Herramientas de desarrollo
 
-`Visual Studio` · `Visual Studio Code` · `Git` · `GitHub` · `CMake` · `Unity`
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078D7?style=flat-square)
+![Git](https://img.shields.io/badge/Git-333333?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-333333?style=flat-square&logo=unity&logoColor=white)
 
 ### 👉 Bases de datos y hosting
 
-`MySQL` · `GitHub Pages`
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-327FC7?style=flat-square&logo=github&logoColor=white)
 
 ### 👉 Diseño gráfico
 
-`Adobe Illustrator` · `Adobe InDesign` · `Adobe Premiere Pro`
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
+![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-E749A0?style=flat-square&logo=adobeindesign&logoColor=white)
+![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-5252CC?style=flat-square&logo=adobepremierepro&logoColor=white)
 
 ### 👉 Sistemas operativos
 
-`Windows` · `Ubuntu` · `Android`
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Android](https://img.shields.io/badge/Android-333333?style=flat-square&logo=android&logoColor=3DDC84)
 
 ---
 
