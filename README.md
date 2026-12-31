@@ -25,7 +25,7 @@ Disfruto programar, diseñar, experimentar y conocer personas con quienes compar
   <a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img src="./OTX2_LOGO.png" alt="Logo de OTX Server 2" width="200"></a>
 </p>
 
-**OTX Server 2** es el proyecto donde más he aprendido y una parte importante de mi camino como desarrollador. Es un servidor Open Tibia para **Tibia 8.60**, en el que he trabajado para modernizar su base sin perder la esencia de OTX 2.
+**OTX Server 2** es el proyecto donde más he aprendido y una parte importante de mi camino como desarrollador. Es un servidor Open Tibia para **Tibia 8.60**, en el que he trabajado para modernizar su base sin perder la esencia de la base original de Tibia.
 
 Aquí he aprendido cómo funciona un servidor por dentro y cómo mantener un proyecto que sigue creciendo: pruebo, rompo, arreglo, mejoro y vuelvo a intentar. Cada cambio es una pequeña victoria y una nueva lección.
 
