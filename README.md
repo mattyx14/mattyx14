@@ -22,7 +22,7 @@ Disfruto programar, diseñar, experimentar y conocer personas con quienes compar
 ## 🌟 OTX Server 2 — Mi proyecto destacado
 
 <p align="center">
-	<img src="./OTX2_LOGO.png" alt="Logo de OTX Server 2" width="200">
+	<a href="https://github.com/mattyx14/otxserver/tree/otxserv2"><img src="./OTX2_LOGO.png" alt="Conoce OTX Server 2" width="200"></a>
 </p>
 
 **OTX Server 2** es el proyecto donde más he aprendido y una parte importante de mi camino como desarrollador. Nació de mi gusto por **Tibia**, un juego de rol multijugador en línea ambientado en un mundo de fantasía, donde puedes explorar, luchar contra criaturas y vivir aventuras con otras personas.
